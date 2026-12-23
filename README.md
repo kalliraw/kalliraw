@@ -1,4 +1,4 @@
-<img src="./assets/banner.svg" alt="Isaak Kallehave — CTO at runlisa, AI Specialist at University Hospital Basel" width="100%">
+<img src="./assets/runlisa-banner.jpg" alt="runlisa: Microsoft 365 governance, built by M365 engineers. Still guessing your M365 posture? Know it, continuously." width="100%">
 
 ### About
 
